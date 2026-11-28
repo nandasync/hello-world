@@ -17,3 +17,7 @@ Este repositório foi criado como parte de uma atividade prática para aprender 
 - Editar arquivos README.md;
 - Registrar alterações por meio de commits;
 - Criar e integrar pull requests.
+
+# experiência com GitHub
+
+Durante esta atividade, tive a oportunidade de conhecer na prática o funcionamento do controle de versão, experimentar a criação de branches e compreender como as alterações podem ser compartilhadas por meio de pull requests.

@@ -2,10 +2,6 @@
 
 olá! meu nome é Maria Fernanda e sou estudante de Tecnologia da Informação.
 
-# sobre mim
-
-tenho interesse em tecnologia, programação e desenvolvimento de software. estou iniciando minha jornada na área de computação e buscando desenvolver novos conhecimentos e habilidades.
-
 # objetivo
 
 Este repositório foi criado como parte de uma atividade prática para aprender a utilizar o GitHub e compreender seus principais recursos.
